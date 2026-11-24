@@ -8,8 +8,8 @@ AMR-Hub combines hospital layouts, agent schedules, movement, tasks, and infecti
 
 - **I want to understand the project:** Read the [project overview](https://github.com/UCL-ARC/amr-hub#amr-hub-project).
 - **I want to run or configure a simulation:** Start with the [technical documentation](https://amr-hub.readthedocs.io/) and [examples](https://github.com/UCL-ARC/amr-hub/tree/main/examples).
-- **I want to prepare a hospital floorplan:** See the [[Floorplan|floorplan guide]] and the [full extraction documentation](https://github.com/UCL-ARC/amr-hub/blob/main/python-code/docs/floorplan_extraction.md).
-- **I want to explore the literature:** See the [[References|reference list]], with general and task-mobility references.
+- **I want to prepare a hospital floorplan:** See the [[Floorplan|Floorplan]] and the [full extraction documentation](https://github.com/UCL-ARC/amr-hub/blob/main/python-code/docs/floorplan_extraction.md).
+- **I want to explore the literature:** See the [[References|References]], with general and task-mobility references.
 - **I want to contribute:** Read the [contributing guidelines](https://github.com/UCL-ARC/amr-hub/blob/main/CONTRIBUTING.md).
 
 ## How it fits together
